@@ -6,5 +6,5 @@ https://github.com/mbrochh/django-react-primer
 
 
 Apps:
-https://github.com/django-mptt/django-mptt
-https://github.com/alex/django-taggit
+*https://github.com/django-mptt/django-mptt
+*https://github.com/alex/django-taggit
