@@ -19,5 +19,13 @@ Facebook
 * [Developer Apps](https://developers.facebook.com/)
 * [API Playground/Sandbox](https://developers.facebook.com/tools/explorer/?path=774635482)
 
-Reddit API
+Reddit
 * [PRAW RTFD](https://praw.readthedocs.io/en/stable/)
+
+
+Mixpanel
+* [Mixpanel API](https://praw.readthedocs.io/en/stable/)
+
+Slack
+* [Slack API](https://api.slack.com/)
+* [Slack Bots](https://api.slack.com/bot-users)
