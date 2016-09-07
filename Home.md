@@ -6,18 +6,18 @@ Backend:
 * https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Node
 
 Inbetween End:
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/React
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Angular
+* [React](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/React)
+* [Angular](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Angular)
 
 
 Development:
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/MachineLearning
+* [Machine Learning](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/MachineLearning)
 
 
 Frontend:
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Javascript
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/CSS
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/HTML
+* [Javascript](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Javascript)
+* [CSS](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/CSS)
+* [HTML](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/HTML)
 
 APIs
 * [APIs](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/APIs)
