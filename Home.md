@@ -1,9 +1,9 @@
 Welcome to the thejimfactor.github.io wiki!
 
 Backend:
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Django
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Flask
-* https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Node
+* [Django](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Django)
+* [Flask](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Flask)
+* [Node](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Node)
 
 Inbetween End:
 * [React](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/React)
