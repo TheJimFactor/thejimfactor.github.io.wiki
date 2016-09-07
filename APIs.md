@@ -15,7 +15,9 @@ Twitter
 
 Facebook
 * [Graph API](https://developers.facebook.com/docs/graph-api)
-* [Pages API]](https://developers.facebook.com/docs/pages)
+* [Pages API](https://developers.facebook.com/docs/pages)
 * [Developer Apps](https://developers.facebook.com/)
 * [API Playground/Sandbox](https://developers.facebook.com/tools/explorer/?path=774635482)
 
+Reddit API
+* [PRAW RTFD](https://praw.readthedocs.io/en/stable/)
