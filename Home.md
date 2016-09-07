@@ -18,3 +18,6 @@ Frontend:
 * https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Javascript
 * https://github.com/TheJimFactor/thejimfactor.github.io/wiki/CSS
 * https://github.com/TheJimFactor/thejimfactor.github.io/wiki/HTML
+
+APIs
+* [APIs](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/APIs)
