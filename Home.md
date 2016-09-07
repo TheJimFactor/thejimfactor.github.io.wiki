@@ -1,6 +1,7 @@
 Welcome to the thejimfactor.github.io wiki!
 
 Backend:
+* [Python](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Python)
 * [Django](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Django)
 * [Flask](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Flask)
 * [Node](https://github.com/TheJimFactor/thejimfactor.github.io/wiki/Node)
