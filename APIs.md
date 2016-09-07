@@ -14,12 +14,14 @@ Shopify
 
 Twitter
 * [Twitter API](https://dev.twitter.com/overview/documentation)
+* [Python Twitter](https://github.com/bear/python-twitter)
 * [Twitter REST API](https://dev.twitter.com/rest/public)
 * [Twitter Tokens](https://dev.twitter.com/oauth/overview)
 * [Twitter Dev Tokens](https://apps.twitter.com/)
 
 Facebook
 * [Graph API](https://developers.facebook.com/docs/graph-api)
+* [Facebook SDK Python](https://github.com/mobolic/facebook-sdk)
 * [Pages API](https://developers.facebook.com/docs/pages)
 * [Developer Apps](https://developers.facebook.com/)
 * [API Playground/Sandbox](https://developers.facebook.com/tools/explorer/?path=774635482)
