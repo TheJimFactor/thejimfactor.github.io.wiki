@@ -4,6 +4,11 @@ Salesforce
 * [Salesforce Bulk API](https://github.com/heroku/salesforce-bulk)
     * Salesforce Bulk API requires you to get a session via simple Salesforce
 
+Zoho CRM
+* [Zoho API](https://www.zoho.com/crm/help/api/)
+* [Zoho API Examples](https://www.zoho.com/crm/help/api/examples.html)
+* [Python Client Library](https://www.zoho.com/reports/help/api/python-client-library.html)
+
 Shopify
 * [Shopify API](https://help.shopify.com/api)
 
