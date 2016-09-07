@@ -24,7 +24,8 @@ Reddit
 
 
 Mixpanel
-* [Mixpanel API](https://praw.readthedocs.io/en/stable/)
+* [Mixpanel API](https://mixpanel.com/help/reference)
+* [Mixpanel Data Export API](https://mixpanel.com/help/reference/data-export-api)
 
 Slack
 * [Slack API](https://api.slack.com/)
