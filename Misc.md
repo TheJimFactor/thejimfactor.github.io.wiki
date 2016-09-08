@@ -1,0 +1,1 @@
+Wacom - WTabletServiceCon under Services can be stopped to prevent memory leaks, then started when I need to use the tablet.
