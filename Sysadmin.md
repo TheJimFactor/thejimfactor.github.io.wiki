@@ -13,3 +13,9 @@ Bash
 Processes:
 * find process: ps aux | grep 'firefox'
 * kill all process by name: pkill -f firefox
+
+
+
+Clock
+* sudo apt-get install ntp - service to keep in sync
+* sudo ntpdate -u time.nist.gov - to get the difference in time
