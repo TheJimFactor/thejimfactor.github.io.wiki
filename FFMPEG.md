@@ -5,3 +5,4 @@ Notes
 * Reencode audio: ./ffmpeg -i postroll720p.mov -c:v copy -c:a libvo_aacenc -b:a 200k newaudio-post-200.mov
 * [Change Frequency](http://superuser.com/questions/292833/how-to-change-audio-frequency) - ffmpeg -i input.mp4 -af asetrate=44100*3/4,atempo=4/3 output.mp4
     * ffmpeg -i ./input.mp3 -filter:a "asetrate=r=48K" -vn ./output.mp3
+    * Don't reencode video - ./ffmpeg -i preroll720p.mov -c:v copy -af asetrate=44100 newpitch-pre-200.mov
