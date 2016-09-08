@@ -9,3 +9,7 @@ SSH:
 Bash
 * redirect output - command-name >  output.txt
 * redirect error - command-name 2> errors.txt
+
+Processes:
+* find process: ps aux | grep 'firefox'
+* kill all process by name: pkill -f firefox
