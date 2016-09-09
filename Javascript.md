@@ -1,5 +1,5 @@
 SubPages:
-[React](React)
+[React](React) - [Angular](Angular)
 
 Charting:
 * [D3.js](https://d3js.org/)
