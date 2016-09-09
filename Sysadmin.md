@@ -14,7 +14,8 @@ Processes:
 * find process: ps aux | grep 'firefox'
 * kill all process by name: pkill -f firefox
 
-
+Top
+* Sort by CPU with n, press M to sort by Memory usage - [Stack Overflow Top](http://unix.stackexchange.com/questions/128953/how-to-display-top-results-sorted-by-memory-usage-in-real-time)
 
 Clock
 * sudo apt-get install ntp - service to keep in sync
