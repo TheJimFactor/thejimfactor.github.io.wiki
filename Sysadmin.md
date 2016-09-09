@@ -18,6 +18,7 @@ Top
 * Sort by CPU with n, press M to sort by Memory usage - [Stack Overflow Top](http://unix.stackexchange.com/questions/128953/how-to-display-top-results-sorted-by-memory-usage-in-real-time)
 Ubuntu 14.04 Upstart
 * manipulate a service - sudo service apache2 stop/start/restart/status
+
 Clock
-* sudo apt-get install ntp - service to keep in sync
+* sudo apt-get install ntp - service to keep in sync edit config file with iburst to update time quicker - http://support.ntp.org/bin/view/Support/GettingStarted#Section_3.1.4.
 * sudo ntpdate -u time.nist.gov - to get the difference in time
