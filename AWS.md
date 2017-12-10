@@ -18,4 +18,4 @@ Instance Types and Prices
 * M5 regular non throttled - 2.5 xeon - tiers are pretty close in terms of compute. high tier has alittle less total compute per dollar, but less overhead so might be alright. have to do some benchmarks down the road
     * 2x large - 8vcpu, 32gb ram - $.4/hr
     * 24x large - 96 vcpu, 384 gb ram - $4.6/hr
-* 
+* x1E - memory optimized - probably not useful in most cases, but recommended for databases if you setup your own?
