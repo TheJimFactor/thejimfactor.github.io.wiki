@@ -6,3 +6,13 @@ Links:
 * [S3]()
 * [Boto3 (python)](https://boto3.readthedocs.io/en/latest/)
 * [Spot Instances](https://aws.amazon.com/ec2/spot/)
+
+
+EC2
+* amazon appears to have standardized it's compute power with ECU measurements on their tiers. If it's accurate is another story.
+
+Instance Types and Prices
+* C5 compute optimized - Intel xeon 3.0 with advanced vector extension 512 avx-512
+* M5 regular non throttled - 2.5 xeon
+    * 2x large - 8vcpu, 32gb ram - 40 cents an hour
+* 
