@@ -19,3 +19,6 @@ Instance Types and Prices
     * 2x large - 8vcpu, 32gb ram - $.4/hr
     * 24x large - 96 vcpu, 384 gb ram - $4.6/hr
 * x1E - memory optimized - probably not useful in most cases, but recommended for databases if you setup your own?
+
+Cluster
+* you can launch instances into groups that have low latency high throughput, not needed for blender cloud render, but for other applications maybe
